@@ -1,10 +1,10 @@
 # Lab 3 · Flet Advanced 2: a real app layout
 
-[🏠 All labs](README.md) · [← Lab 2](lab-02-working-task-list.md) · **Lab 3** · [Lab 4 →](lab-04-tasks-that-stay.md)
+[All labs](README.md) · [← Lab 2](lab-02-working-task-list.md) · **Lab 3** · [Lab 4 →](lab-04-tasks-that-stay.md)
 
-> 🎯 **Goal:** your tasks as cards in a grid that fits any screen, a second screen for adding tasks, and one piece of live data from the internet.
+> **Goal:** your tasks as cards in a grid that fits any screen, a second screen for adding tasks, and one piece of live data from the internet.
 
-> 🏁 **Start from:** your Lab 2 code. Install `httpx` **before** the session:
+> **Start from:** your Lab 2 code. Install `httpx` **before** the session:
 >
 > ```bash
 > pip install httpx
@@ -12,7 +12,7 @@
 
 ---
 
-## 🛠️ Steps
+## Steps
 
 | # | Step | What you do |
 | :-: | --- | --- |
@@ -22,7 +22,27 @@
 | 4 | **Fetch something live** | A **"Suggest a task"** button with an `async` handler. Show *"Loading…"* (call `update()`, since you are mid-handler), `await` the API call with a timeout, add the result as a task, and show a friendly message if it fails. |
 | 5 | **Make it yours** | Add at least one personal touch (ideas below). |
 
-### 🌐 APIs you can use for step 4
+### Step 1: anatomy of a card
+
+<p align="center">
+  <img src="images/lab3-card-anatomy.png" width="720" alt="One task card with labels: the Container gives padding, colour and rounded corners; a Column puts the title on top; a Row lays the details side by side; a Stack puts a red badge on top of the card.">
+</p>
+
+### Step 2: the grid, resizing
+
+`col={"sm": 12, "md": 6, "lg": 4}` means: on a small screen a card takes the full width, on a medium screen half, on a large screen a third.
+
+<p align="center">
+  <img src="images/lab3-responsive-grid.gif" width="720" alt="Animation: the app window narrows and the grid changes from 3 cards per row to 2, then 1, then widens back to 3.">
+</p>
+
+### Step 4: live data, with and without wifi
+
+<p align="center">
+  <img src="images/lab3-live-data.gif" width="720" alt="Animation: Suggest a task is clicked, Loading… appears, and a new task from the internet is added. Then the wifi is off, the button is clicked again, and a friendly error message appears instead.">
+</p>
+
+#### APIs you can use
 
 Pick one, or use another you like:
 
@@ -30,21 +50,21 @@ Pick one, or use another you like:
 | --- | --- |
 | [Advice Slip](https://api.adviceslip.com/) | A random piece of advice, one short sentence |
 | [Open-Meteo](https://open-meteo.com/en/docs) | Current weather for any latitude and longitude |
-| [Dog CEO](https://dog.ceo/dog-api/) | A random dog photo URL 🐶 |
+| [Dog CEO](https://dog.ceo/dog-api/) | A random dog photo URL |
 
 ---
 
-## 🎨 Make it yours
+## Make it yours
 
 Pick at least one:
 
-- 🔎 **A detail screen:** tap a card to open `/task` with everything about that task.
-- 🫙 **An empty state:** a friendly message and an emoji when there are no tasks.
-- 🎨 **Your look:** card colours by priority or category, and a badge that says something only you would say.
+- **A detail screen:** tap a card to open `/task` with everything about that task.
+- **An empty state:** a friendly message and an emoji when there are no tasks.
+- **Your look:** card colours by priority or category, and a badge that says something only you would say.
 
 ---
 
-## ✅ Done when
+## Done when
 
 - [ ] Each task is a card built from `Container`, `Row` and `Column`.
 - [ ] Narrowing the window changes how many cards fit in a row.
@@ -55,13 +75,13 @@ Pick at least one:
 
 ---
 
-## 🚀 Stretch
+## Stretch
 
 A **third screen**, or an API result shown in its **own styled card**.
 
 ---
 
-## 🐛 Common snags
+## Common snags
 
 <details>
 <summary><b>Click to open</b>, when you are stuck</summary>
@@ -79,7 +99,7 @@ A **third screen**, or an API result shown in its **own styled card**.
 
 ---
 
-## 🔍 Explore: related Flet Studio projects
+## Explore: related Flet Studio projects
 
 - [ResponsiveRow](https://studio.flet.dev/gallery/example/controls/core/responsive_row/responsive_row): `col` values for each screen size. Resize the preview to watch the grid move.
 - [Text on image (Stack)](https://studio.flet.dev/gallery/example/controls/core/stack/text_on_image): one control layered on another, the same trick as the priority badge.
@@ -88,6 +108,6 @@ A **third screen**, or an API result shown in its **own styled card**.
 
 ---
 
-> ➡️ **Next, in Lab 4:** close the app and the tasks are gone. Next time, they stay.
+> **Next, in Lab 4:** close the app and the tasks are gone. Next time, they stay.
 
-[🏠 All labs](README.md) · [← Lab 2](lab-02-working-task-list.md) · [Lab 4 →](lab-04-tasks-that-stay.md)
+[All labs](README.md) · [← Lab 2](lab-02-working-task-list.md) · [Lab 4 →](lab-04-tasks-that-stay.md)

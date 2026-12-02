@@ -1,18 +1,22 @@
 # Lab 4 · Databases & Deployment: tasks that stay
 
-[🏠 All labs](README.md) · [← Lab 3](lab-03-real-app-layout.md) · **Lab 4**
+[All labs](README.md) · [← Lab 3](lab-03-real-app-layout.md) · **Lab 4**
 
-> 🎯 **Goal:** your tasks live in a Supabase table, so they survive closing the app. Your keys stay out of GitHub, and Row Level Security is on with a policy you can explain.
+> **Goal:** your tasks live in a Supabase table, so they survive closing the app. Your keys stay out of GitHub, and Row Level Security is on with a policy you can explain.
 
-> 🏁 **Start from:** your Lab 3 code. **Before** the session you need a Supabase account, and:
+> **Start from:** your Lab 3 code. **Before** the session you need a Supabase account, and:
 >
 > ```bash
 > pip install supabase python-dotenv
 > ```
 
+<p align="center">
+  <img src="images/lab4-tasks-stay.gif" width="720" alt="Animation: the app shows three tasks, the app is closed while the Supabase table still holds them, then the app reopens, loads from Supabase, and shows the same three tasks.">
+</p>
+
 ---
 
-## 🛠️ Steps
+## Steps
 
 | # | Step | What you do |
 | :-: | --- | --- |
@@ -22,22 +26,34 @@
 | 4 | **Turn on RLS** | Enable **Row Level Security** and watch the app get `[]`. Add a policy that lets the app read and write tasks. |
 | 5 | **Make it yours** | Add at least one personal touch (ideas below). |
 
-> 🔐 **Keys never go in chats, slides or GitHub.** They live only in your `.env` file.
+### Steps 1 and 3: the table matches the dataclass
+
+<p align="center">
+  <img src="images/lab4-table-matches-task.png" width="720" alt="A Task dataclass with fields id, title, done, priority and category next to a Supabase tasks table with the same columns, colour-matched. [Task(**row) for row in rows] turns each row into an object.">
+</p>
+
+### Step 2: keys stay on your laptop
+
+<p align="center">
+  <img src="images/lab4-keep-secrets-out.png" width="720" alt="main.py and .gitignore go from your laptop to the GitHub repo. .env, holding the URL and anon key, is blocked by .gitignore and never reaches GitHub.">
+</p>
+
+> **Keys never go in chats, slides or GitHub.** They live only in your `.env` file.
 
 ---
 
-## 🎨 Make it yours
+## Make it yours
 
 Pick at least one:
 
-- 🏷️ **Your own column:** a category or due day that is saved in the table and shown on the card.
-- 🧹 **Clear done:** a button that deletes every finished task from the table.
-- 🔢 **Sorted:** load the tasks in priority order with `.order()`.
-- 📊 **A live count:** *"7 tasks saved"*, counted from the table, not the screen.
+- **Your own column:** a category or due day that is saved in the table and shown on the card.
+- **Clear done:** a button that deletes every finished task from the table.
+- **Sorted:** load the tasks in priority order with `.order()`.
+- **A live count:** *"7 tasks saved"*, counted from the table, not the screen.
 
 ---
 
-## ✅ Done when
+## Done when
 
 - [ ] The `tasks` table has columns matching `Task` and a primary key.
 - [ ] Tasks are still there after closing and reopening the app.
@@ -48,17 +64,17 @@ Pick at least one:
 
 ---
 
-## 🔬 Research
+## Research
 
 List the tables behind an app you use every day.
 
-## 🚀 Stretch
+## Stretch
 
 Deploy with `flet publish` and GitHub Pages, and share the link.
 
 ---
 
-## 🐛 Common snags
+## Common snags
 
 <details>
 <summary><b>Click to open</b>, when you are stuck</summary>
@@ -76,7 +92,7 @@ Deploy with `flet publish` and GitHub Pages, and share the link.
 
 ---
 
-## 🔍 Explore: related Flet Studio projects
+## Explore: related Flet Studio projects
 
 - [CRUD "User Manager"](https://studio.flet.dev/gallery/example/cookbook/declarative_vs_imperative_crud_app/declarative): add, edit and delete records on one screen. It does the same four operations as this lab but keeps them in a list. Where would each Supabase call go?
 - [Shared preferences](https://studio.flet.dev/gallery/example/services/shared_preferences/shared_preferences): saves data on the device itself. Compare: data on one device versus a database any device can reach.
@@ -84,6 +100,6 @@ Deploy with `flet publish` and GitHub Pages, and share the link.
 
 ---
 
-> ➡️ **Next, in Session 5:** ship it, with a live link anyone can open. 🚀
+> **Next, in Session 5:** ship it, with a live link anyone can open.
 
-[🏠 All labs](README.md) · [← Lab 3](lab-03-real-app-layout.md)
+[All labs](README.md) · [← Lab 3](lab-03-real-app-layout.md)

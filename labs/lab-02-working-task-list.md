@@ -1,14 +1,18 @@
 # Lab 2 · Flet Advanced 1: a working task list
 
-[🏠 All labs](README.md) · [← Lab 1](lab-01-task-model.md) · **Lab 2** · [Lab 3 →](lab-03-real-app-layout.md)
+[All labs](README.md) · [← Lab 1](lab-01-task-model.md) · **Lab 2** · [Lab 3 →](lab-03-real-app-layout.md)
 
-> 🎯 **Goal:** your task list on screen. You can add a task, mark each task done, and the app looks like yours.
+> **Goal:** your task list on screen. You can add a task, mark each task done, and the app looks like yours.
 
-> 🏁 **Start from:** your Lab 1 code. Missed Lab 1? Ask for the checkpoint file in the chat.
+> **Start from:** your Lab 1 code. Missed Lab 1? Ask for the checkpoint file in the chat.
+
+<p align="center">
+  <img src="images/lab2-add-and-tick.gif" width="720" alt="Animation: a task is typed into the field, Add is clicked, the new task appears in the list, then the first task is ticked and the counter changes to 1 of 3 done.">
+</p>
 
 ---
 
-## 🛠️ Steps
+## Steps
 
 | # | Step | What you do |
 | :-: | --- | --- |
@@ -18,20 +22,34 @@
 | 4 | **Make it yours** | Add at least one personal touch (ideas below). |
 | 5 | **Control tree** | Type your screen's tree in the chat, for example: `page → Column → Row → Checkbox, Text` |
 
+### What happens when you tick a box
+
+<p align="center">
+  <img src="images/lab2-tick-flow.png" width="720" alt="Flow: you tick the checkbox, the on_change handler runs, e.control.data.complete() changes the task, show() rebuilds the rows, and the screen shows the change.">
+</p>
+
+### Your control tree
+
+Before you type yours in the chat, compare it with this one:
+
+<p align="center">
+  <img src="images/lab2-control-tree.png" width="720" alt="A task list screen with coloured outlines next to its tree: page contains a Column, the Column contains three Rows, and each Row holds a Checkbox and a Text.">
+</p>
+
 ---
 
-## 🎨 Make it yours
+## Make it yours
 
 Pick at least one:
 
-- 🎨 **Your look:** an app title with your name, your colours, and your emoji on the done checkbox.
-- 📊 **Progress:** a line like *"3 of 5 done"*, or a celebration message when everything is ticked.
-- 🥚 **An easter egg:** a secret task title that changes the theme or shows a surprise, like in the PT.
-- 🗂️ **Your filter:** buttons for *Work / Startup / Personal*, built with a comprehension and an `if`.
+- **Your look:** an app title with your name, your colours, and your emoji on the done checkbox.
+- **Progress:** a line like *"3 of 5 done"*, or a celebration message when everything is ticked.
+- **An easter egg:** a secret task title that changes the theme or shows a surprise, like in the PT.
+- **Your filter:** buttons for *Work / Startup / Personal*, built with a comprehension and an `if`.
 
 ---
 
-## ✅ Done when
+## Done when
 
 - [ ] The tasks are built with a comprehension, not copied out by hand.
 - [ ] Adding a task makes it appear.
@@ -41,14 +59,14 @@ Pick at least one:
 
 ---
 
-## 🚀 Stretch
+## Stretch
 
 - A **"show only open tasks"** filter inside the comprehension.
 - Rewrite the comprehension as a **loop**, and say which version is clearer.
 
 ---
 
-## 🐛 Common snags
+## Common snags
 
 <details>
 <summary><b>Click to open</b>, when you are stuck</summary>
@@ -65,7 +83,7 @@ Pick at least one:
 
 ---
 
-## 🔍 Explore: related Flet Studio projects
+## Explore: related Flet Studio projects
 
 Use these to **compare after the lab**, not to copy during it.
 
@@ -75,6 +93,6 @@ Use these to **compare after the lab**, not to copy during it.
 
 ---
 
-> ➡️ **Next, in Lab 3:** better layouts, a second screen, and live data.
+> **Next, in Lab 3:** better layouts, a second screen, and live data.
 
-[🏠 All labs](README.md) · [← Lab 1](lab-01-task-model.md) · [Lab 3 →](lab-03-real-app-layout.md)
+[All labs](README.md) · [← Lab 1](lab-01-task-model.md) · [Lab 3 →](lab-03-real-app-layout.md)

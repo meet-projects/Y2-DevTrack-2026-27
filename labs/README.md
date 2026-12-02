@@ -1,10 +1,10 @@
-# 🧪 Y2 Dev Track · Labs
+# Y2 Dev Track · Labs
 
 > **One app, four labs.** Every lab builds on the last one. By the end, you have a task list app that looks like yours, works on any screen, pulls live data from the internet, and keeps your tasks safe in a real database.
 
 ```
 Lab 1 ──► Lab 2 ──► Lab 3 ──► Lab 4 ──► Session 5
-model     screen    layout    database  ship it 🚀
+model     screen    layout    database  ship it
 ```
 
 | # | Lab | What you build | Topic |
@@ -16,22 +16,24 @@ model     screen    layout    database  ship it 🚀
 
 ---
 
-## 🔁 In every lab
+## In every lab
 
 - **Make it yours.** Each lab asks for at least one personal touch. You should be able to explain it.
 - **Standup.** When you answer *"Where am I?"*, show your personal addition.
 - **README.** Keep a **Spoilers** section in your project README that lists your easter eggs.
 - **Save.** Commit and push when you finish a step, not only at the end.
 
-## 📖 How each lab page is organised
+## How each lab page is organised
 
 | Section | What it tells you |
 | --- | --- |
-| 🎯 **Goal** | What your app does by the end |
-| 🏁 **Start from** | The code you begin with |
-| 🛠️ **Steps** | What to build, in order |
-| 🎨 **Make it yours** | Ideas for your personal touch |
-| ✅ **Done when** | A checklist to know you finished |
-| 🚀 **Stretch** | For when you are done early |
-| 🐛 **Common snags** | The bugs most people hit, so you can spot them fast |
-| 🔍 **Explore** | Flet Studio examples to compare with your own app |
+| **Goal** | What your app does by the end |
+| **Start from** | The code you begin with |
+| **Steps** | What to build, in order |
+| **Make it yours** | Ideas for your personal touch |
+| **Done when** | A checklist to know you finished |
+| **Stretch** | For when you are done early |
+| **Common snags** | The bugs most people hit, so you can spot them fast |
+| **Explore** | Flet Studio examples to compare with your own app |
+
+> The pictures and animations on each page are sketches of what your app could look like. Yours will look like yours.
